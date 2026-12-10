@@ -30,6 +30,8 @@ h1, h2, h3, p, ul, ol { margin: 0; }
 .pages a.sub { padding: 0 18px; background: var(--accent); color: var(--on-accent); font-weight: 600; }
 .pages a.sub:hover { background: #fff; color: var(--on-accent); }
 .foot { margin-top: 72px; padding-top: 24px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 24px; }
+.foot .by { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; }
+.foot .studio { display: block; height: 40px; width: auto; margin-left: -6px; }  /* the tree's own clear space, so it lines up with the page's left edge */
 .foot .links { display: flex; flex-wrap: wrap; gap: 4px 24px; }
 .foot a { display: inline-flex; align-items: center; min-height: 44px; }
 
