@@ -6,15 +6,19 @@ intro = "A new reel goes up every week, and each one shows only what's new since
 
 [[reel]]
 date = 2026-12-12
-length = "0:38"
+length = "0:52"
 title = "Saturn in the sky, and battles you can relive"
-summary = "A busy week. Most of it is small on screen, and these two changes show best."
+summary = "A busy week. Most of it is small on screen, and these three changes show best."
 music = "Closing Range, GHOST TRACK's own layered score."
 video = ""
 
 [[reel.change]]
 name = "SATURN"
 text = "Blind Watch, the first mission, is set in Saturn's rings, and now the planet sits in the sky to the north, at its true size. Turn a camera that way and it fills the picture."
+
+[[reel.change]]
+name = "KEY MOMENTS"
+text = "Click a key moment and the Debrief shows what you saw, what you did, and what was really there."
 
 [[reel.change]]
 name = "RELIVE THE BATTLE"
