@@ -1,0 +1,144 @@
+# The watch log: one entry for each reel, newest first. Owner: read README.md in this folder first.
+# date, length and title are shown. `video` is the reel's YouTube id once it is uploaded (the part after watch?v=).
+# The weekly run drafts the new entry in its pull request; you merge it after you post the reel.
+
+intro = "A new reel goes up every week, and each one shows only what's new since the last. The oldest is at the bottom."
+
+[[reel]]
+date = 2026-12-12
+length = "0:38"
+title = "Saturn in the sky, and battles you can relive"
+summary = "A busy week. Most of it is small on screen, and these two changes show best."
+music = "Closing Range, GHOST TRACK's own layered score."
+video = ""
+
+[[reel.change]]
+name = "SATURN"
+text = "Blind Watch, the first mission, is set in Saturn's rings, and now the planet sits in the sky to the north, at its true size. Turn a camera that way and it fills the picture."
+
+[[reel.change]]
+name = "RELIVE THE BATTLE"
+text = "Once a battle is over and its record unsealed, click any ship or any moment in the Debrief and the free camera flies to it. Press play and the camera stays with that ship through the fight, with every gun, hit and blow-up seen and heard. It plays at half speed too."
+
+[[reel]]
+date = 2026-12-05
+length = "0:40"
+title = "The prologue, and a Debrief that opens sealed"
+summary = "A light week, mostly spent getting the first friend test out the gate."
+music = "Closing Range, GHOST TRACK's own layered score."
+video = "JNY2PswMYAk"
+
+[[reel.change]]
+name = "PROLOGUE"
+text = "PROLOGUE on the main menu now opens a training watch. The console boots up in the dark, then Chief Sall walks you through seven lessons with two training ships, from reading the plot to a first shot at an old target hull."
+
+[[reel.change]]
+name = "CHIEF SALL"
+text = "Her words type out in a bar along the bottom of the plot. As she names something relevant to gameplay, it lights up in lilac, with a thin line from her bar pointing it out. This holds true for any mission with a tutorial element to it."
+
+[[reel.change]]
+name = "KEY MOMENTS"
+text = "The Debrief now shows you a list of three to five key moments that were integral to either your loss or your victory."
+
+[[reel.change]]
+name = "SEALED DEBRIEF"
+text = "A key pillar of this game is the Debrief, and how it shows players what is true versus what they believed. Prior to this update, a player could look at the Debrief and see the whole truth, then replay the same mission without penalty. Now, when a watch ends, the Debrief opens only on what your fleet knew: Key Moments, and every call you made. The truth stays sealed until you press UNSEAL THE RECORD. If you beat the mission, you can unseal it without penalty. However, if you lost the mission, you must replay it as-is - or, you can unseal the record, learn the truth, and then have to play a mutation of the map where pieces have been moved around."
+
+[[reel]]
+date = 2026-11-28
+length = "2:41"
+title = "Milestone 1: the whole game so far"
+summary = "The first mission is done, and this is a look at everything built so far."
+music = "Closing Range, GHOST TRACK's own layered score."
+video = "L5fjlDzXego"
+
+[[reel.change]]
+name = "MILESTONE 1"
+text = "Blind Watch in the Ice Rings, the first mission, is done and signed off. This video is a look at the whole game so far, from the first build to now."
+
+[[reel.change]]
+name = "MAIN MENU"
+text = "The game now opens on its own main menu, with a radar sweep on an empty plot, instead of dropping you straight into a watch."
+
+[[reel.change]]
+name = "MUSIC"
+text = "A watch now has a score. It starts as a low drone and adds a layer each time things heat up on the plot: a contact, a hostile, your ships firing, then heavy fire."
+
+[[reel.change]]
+name = "BIGGER PLOT"
+text = "The flat plot's map now fills its whole panel, and zooms toward the mouse."
+
+[[reel]]
+date = 2026-11-22
+length = "1:23"
+title = "Camera feeds and staff officers"
+music = "Stay the Course, Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0."
+video = "Nfzl58RClOY"
+
+[[reel.change]]
+name = "STAFF OFFICERS"
+text = "The Threat Analyst and Recon & Drone staff officers now exist. The TA works your Alert queue, one at a time, and proposes a choice of action among those available. You can also ask your TA about something and they will prioritize it. The Recon & Drone officer adds to your Alert queue by claiming cameras and piloting them out to look at signals and visually confirm them for you."
+
+[[reel.change]]
+name = "MULTICAM"
+text = "Warships now have multiple camera points on them, which you can switch between."
+
+[[reel.change]]
+name = "MULTISPOT"
+text = "Multiple spot monitors now exist instead of just one."
+
+[[reel.change]]
+name = "PATCHBOARD"
+text = "Run cords to pick which camera show on which spot."
+
+[[reel.change]]
+name = "DRONE LIMITS"
+text = "Fly a drone out of range and it loses its link. Then it blows itself up on a timer, so it can't be claimed by the enemy."
+
+[[reel.change]]
+name = "CHASE DEFAULT"
+text = "The Chase camera is now the default camera for a ship."
+
+[[reel.change]]
+name = "FIRST SOUNDS"
+text = "Key clicks, a captain's beep as an order is acknowledged, and the thump of your guns and of hits. They are stand-ins for now."
+
+[[reel.change]]
+name = "TOOLTIPS"
+text = "We got 'em."
+
+[[reel]]
+date = 2026-11-17
+length = "0:50"
+title = "A debrief that shows where you were fooled"
+summary = "Still early, and still no sound in the game itself."
+music = "Stay the Course, Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0."
+video = "c_whsP90DLY"
+
+[[reel.change]]
+name = "THE DEBRIEF"
+text = "After a mission, see what you believed, what was really there, and both at once, then replay it."
+
+[[reel.change]]
+name = "FREE CAMERA"
+text = "A free 3D camera to fly around the replay."
+
+[[reel.change]]
+name = "GUN HOUSES"
+text = "The frigate's guns now sit in proper gun houses."
+
+[[reel.change]]
+name = "SHRIKE"
+text = "A small escort gunship that circles your frigate."
+
+[[reel.change]]
+name = "COMMAND KEYS"
+text = "Command keys that press down when you use them."
+
+[[reel]]
+date = 2026-11-14
+length = "1:58"
+title = "First look"
+tag = "THE FIRST VIDEO"
+summary = "The console's three boards, the plot in 2D and 3D, a decoy found by a camera drone, a \"Taking fire!\" call, and the test duel through a drone camera."
+video = "PuteH_OEq5Y"

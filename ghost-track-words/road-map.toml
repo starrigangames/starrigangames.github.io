@@ -1,0 +1,47 @@
+# The road map page. The counts, the rows and the lists come from the Road Map page's completeness rows,
+# so nothing here is a count. Owner: read README.md in this folder first.
+
+[page]
+# The weekly run rewrites these two with the week's change.
+counted_on = "December 12"
+last_change = "Nine pieces were finished this week, among them real orbits around Saturn, the Debrief's Key Moments, and a tape deck you can switch on during a watch."
+
+intro = "One block is one named piece of the design. When the design grows, its row gets longer."
+caution = "A short row can look nearly done when there just isn't much designed there yet. Art is a good example: most of what is designed is built, and the ships are still grey blockouts."
+ideas = "a campaign, saving a run, a bigger Destroyer class, klaxons for the command room."
+
+[[milestone]]
+state = "built"
+label = "MILESTONE 1 · DONE NOV 22"
+text = "The first mission, Blind Watch, plays from start to finish."
+
+[[milestone]]
+state = "soon"
+label = "MILESTONE 2 · NOW"
+text = "Finishing Blind Watch: a bunker prologue that teaches it, a Debrief of Key Moments, deeper help, and a Windows build for the first testers."
+
+[[milestone]]
+state = "waits"
+label = "MILESTONE 3 · AFTER THAT"
+text = "A testing sandbox and better debugging."
+
+[[milestone]]
+state = "waits"
+label = "LATER"
+text = "Broken Flag, the second mission. Task Groups, Transfer of Flag, relay routes, cables and barges come with it."
+
+# "Not designed yet" lines, one for each group. Public words, written by hand: the Road Map page's own lines name labs and tickets.
+[group."Gameplay"]
+not_designed = "a campaign."
+[group."Content"]
+not_designed = "scenarios past the first three, and a bigger Destroyer class."
+[group."Interface and feel"]
+not_designed = "orders on the 3D plot, and the recognition page."
+[group."Art"]
+not_designed = "how the ships will finally look."
+[group."Sound"]
+not_designed = "klaxons for the command room."
+[group."Story and world"]
+not_designed = "the campaign's story."
+[group."Tech and tools"]
+not_designed = "saving a run, and multiplayer."

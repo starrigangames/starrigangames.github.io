@@ -1,0 +1,10 @@
+# Names from the game's world that the site may print. One to a line.
+# The build refuses a page that prints any other name from the game's world (a ship, a Captain, the flagship, a codename).
+# This list starts with the names the approved site design already shows. Add a name only when you want strangers to read it.
+GHOST TRACK
+Starrigan Games
+Blind Watch
+Broken Flag
+Last Known Position
+Shrike
+Chief Sall
