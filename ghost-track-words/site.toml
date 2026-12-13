@@ -1,0 +1,45 @@
+# The front page and the words every page shares. Owner: read README.md in this folder first.
+
+[settings]
+# The site's own address, with no https://.
+# The reel's end card prints four of these settings (address, studio, reddit_url, eyebrow) from its own copy in the
+# game's repo, and one sentence of the opening. Change that copy too, and draw the card again: the build stops while
+# the two differ, or when the opening no longer holds the card's sentence.
+address = "starrigangames.github.io"
+studio = "Starrigan Games"
+# The channel. The handle and the uploads playlist are the channel's, from its page.
+youtube_url = "https://www.youtube.com/@starrigangames"
+youtube_uploads_playlist = "UU2NNZs5tsMXJpKHMDCYl5gQ"
+# The owner's Reddit profile address (given 2026-12-06). The site's Follow on Reddit buttons and the end card print it.
+# The end card can't be drawn without it.
+reddit_url = "https://www.reddit.com/user/_Fauxpaw/"
+# The feedback form's public link (published by the owner 2026-12-06). Emptied, the page says the form is not open yet.
+form_url = "https://docs.google.com/forms/d/e/1FAIpQLSdTLLa7q4UPl3zx8JHOGQB_nAix1s448SOe53C6hIrcVKcBnQ/viewform"
+
+[cover]
+eyebrow = "TACTICAL FLEET COMMAND // NO GOD CAMERA"
+# The opening is the owner's own words (December 1). Change it only at their word.
+opening = "GHOST TRACK is a space fleet simulation game, where you run intelligence for a battlefleet through CRT consoles and camera feeds. Reports can be wrong, delayed, or spoofed; so you must send camera drones to visually confirm targets for the ships in your command."
+status = "In development. One mission is built so far, and a new reel goes up every week."
+# Setting lines: a few lines about the world, under the opening. Each one is the owner's to approve, line by line. The first is the owner's own
+# sentence, with "a few centuries ago" for "a long time ago". Approved as written by the owner 2026-12-06. Nothing shows while the list is empty.
+setting = [
+  "A few centuries ago, Earth had to be evacuated due to the uprising of AI, abandoning a large portion of humanity that simply couldn't escape.",
+  "Mars, the first colony, began as a democracy and became a military dictatorship. You serve in its navy.",
+]
+
+[feedback]
+heading = "Tell me what you think"
+questions = ["What caught your eye?", "What confused you?", "Would you play this?"]
+button = "Open the feedback form"
+note = "It's three questions, and you don't need an account."
+not_open = "The form isn't open yet. It will be here soon."
+
+[how_its_made]
+# The owner's paragraph, signed by them alone.
+heading = "How it's made"
+text = "As to my workflow, it's primarily all done with Claude using Matt Pocock skills. My lab-forward design has also been a tremendous boon. I also have a subscription to Gemini that I've been using to prompt my own brain with ideas."
+signed = "Fauxpaw"
+
+[footer]
+line = "GHOST TRACK. A new reel every week."
