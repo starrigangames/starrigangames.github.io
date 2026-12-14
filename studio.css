@@ -1,4 +1,4 @@
-/* Starrigan Games company page. One dark green theme, no scripts, nothing loaded from other sites. */
+/* Starrigan Games company page. One dark green theme, nothing loaded from other sites. Its one script, at the foot of the page, runs the clip reel on the project card. */
 /* Layout: one column, 1120px at most, 32px side gutters (20px on phones). The project card is picture beside words, stacked under 860px. */
 
 /* The same three fonts the GHOST TRACK pages use, served from this folder. Licences sit beside them. */
@@ -65,6 +65,16 @@ h1, h2, h3, p { margin: 0; }
 .project:hover { border-color: var(--accent); }
 .project .shot { position: relative; align-self: stretch; min-height: 330px; border-right: 1px solid var(--line); overflow: hidden; }
 .project .shot img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+/* The clip reel lies over the still picture and fades in once it is playing. Until then, and for anyone it never plays for, the still shows. */
+.project .shot video { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .6s ease; }
+.project .shot.rolling video { opacity: 1; }
+/* Pause and play for the reel: above the card's own link, so a press stops the clips instead of opening the page. */
+.reel-toggle { position: absolute; left: 12px; bottom: 12px; z-index: 1; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid var(--line); background: rgba(8, 17, 13, .82); color: var(--accent); cursor: pointer; }
+.reel-toggle[hidden] { display: none; }
+.reel-toggle:hover { border-color: var(--accent); color: #fff; }
+.reel-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.reel-toggle::before { content: ""; width: 14px; height: 16px; border: solid currentColor; border-width: 0 5px; }  /* two bars: pause */
+.paused .reel-toggle::before { width: 0; height: 0; margin-left: 4px; border-style: solid; border-width: 9px 0 9px 15px; border-color: transparent transparent transparent currentColor; }  /* a triangle: play */
 .project .copy { display: flex; flex-direction: column; justify-content: center; gap: 14px; min-width: 0; padding: 32px; }
 .project h3 { font-family: var(--game); font-weight: 400; font-size: clamp(34px, 4vw, 46px); line-height: 1; letter-spacing: 2px; }
 .project h3 a { color: var(--accent); text-decoration: none; }

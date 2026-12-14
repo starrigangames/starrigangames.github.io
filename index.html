@@ -28,7 +28,11 @@
 <section class="sec" aria-labelledby="projects">
 <h2 class="label" id="projects">Projects</h2>
 <article class="project">
-<div class="shot"><img src="images/ghost-track-console.jpg" alt="The GHOST TRACK console" width="1280" height="800"></div>
+<div class="shot">
+<img src="images/ghost-track-console.jpg" alt="The GHOST TRACK console" width="1280" height="800">
+<video muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true" tabindex="-1" width="960" height="600"><source src="images/ghost-track-reel.mp4" type="video/mp4"></video>
+<button class="reel-toggle" type="button" aria-label="Pause the clips" hidden></button>
+</div>
 <div class="copy">
 <p class="eyebrow">TACTICAL FLEET COMMAND // NO GOD CAMERA</p>
 <h3><a href="ghost-track/">GHOST TRACK</a></h3>
@@ -49,5 +53,50 @@
 </div>
 <div class="treeline" aria-hidden="true"></div>
 <footer class="wrap foot">STARRIGAN GAMES // NEWFOUNDLAND</footer>
+<script>
+/* The clip reel on the GHOST TRACK card: short clips of the game, laid over the still picture.
+   It plays while the card is on screen. A visitor whose device asks for less motion, or to save data,
+   keeps the still picture and gets a play button: the clips are only fetched if they press it. */
+(function () {
+  var shot = document.querySelector('.project .shot');
+  var reel = shot && shot.querySelector('video');
+  var button = shot && shot.querySelector('.reel-toggle');
+  if (!reel || !button || !reel.play) return;
+
+  var lessMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var savingData = navigator.connection && navigator.connection.saveData;
+  var stopped = Boolean(lessMotion || savingData);  /* true while the visitor wants the clips still */
+  var onScreen = !('IntersectionObserver' in window);
+
+  function showButton() {
+    shot.classList.toggle('paused', stopped);
+    button.setAttribute('aria-label', stopped ? 'Play the clips' : 'Pause the clips');
+    button.hidden = false;
+  }
+  function update() {
+    if (onScreen && !stopped && !document.hidden) {
+      var started = reel.play();
+      /* A browser that refuses to start the clips itself (a phone saving power, say) leaves the still picture and offers the play button. */
+      if (started && started.catch) started.catch(function (why) { if (why && why.name === 'NotAllowedError') { stopped = true; showButton(); } });
+    } else {
+      reel.pause();
+    }
+  }
+
+  reel.addEventListener('playing', function () { shot.classList.add('rolling'); showButton(); });
+  button.addEventListener('click', function () { stopped = !stopped; showButton(); update(); });
+  document.addEventListener('visibilitychange', update);
+  if (stopped) showButton();
+
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (entries) {
+      onScreen = entries[entries.length - 1].isIntersecting;
+      update();
+    }, { threshold: 0.25 }).observe(shot);
+  } else {
+    update();
+  }
+})();
+</script>
 </body>
 </html>
