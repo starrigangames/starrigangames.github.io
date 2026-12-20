@@ -3,8 +3,8 @@
 [settings]
 # The site's own address, with no https://.
 # The reel's end card prints four of these settings (address, studio, reddit_url, eyebrow) from its own copy in the
-# game's repo, and one sentence of the opening. Change that copy too, and draw the card again: the build stops while
-# the two differ, or when the opening no longer holds the card's sentence.
+# game's repo. Change that copy too, and draw the card again: the build stops while the two differ. The line under the
+# card's title is the card's own, so the opening can change here alone.
 address = "starrigangames.github.io"
 studio = "Starrigan Games"
 # The channel. The handle and the uploads playlist are the channel's, from its page.
