@@ -78,7 +78,7 @@ text = "After a mission, see what you believed, what was really there, and both 
 name = "GHOST TRACK"
 piece = "Ghosts that stay on the plot until found or dropped"
 glossary = "ghost"
-more = "Milestone 2 keeps a ghost on the plot until it is found or dropped."
+more = "It stays on the plot until it is found or dropped."
 
 [[chapter.term]]
 name = "KEY MOMENTS"

@@ -15,7 +15,7 @@ Everything in this folder is public, comments included. The builder stops, and w
 | `names.txt` | The names from the game's world the site may print. Anything else from that world (a ship, a Captain, the flagship) stops the build | You |
 | `pictures/` | Pictures for the shot slots, taken from the reels. A slot with no picture shows a plain panel | You approve each one |
 
-Nothing about how built a piece is typed by hand. A term card names a piece on the game's road map (`piece = "..."`), and its mark follows that piece: filled when built, half filled when milestone 2 builds it, empty when designed and waiting. A term with no piece on the road map says its own `state` instead (`idea`, for example). A card that has a `glossary = "..."` takes its first words from the game's own console line for that word, so the site and the game agree.
+Nothing about how built a piece is typed by hand. A term card names a piece on the game's road map (`piece = "..."`), and its mark follows that piece: filled when built, half filled when the milestone under way builds it, empty when designed and waiting. A term with no piece on the road map says its own `state` instead (`idea`, for example). A card that has a `glossary = "..."` takes its first words from the game's own console line for that word, so the site and the game agree.
 
 Approving a name with a rank or a title, such as `Chief Sall`, lets the name through without it too.
 
