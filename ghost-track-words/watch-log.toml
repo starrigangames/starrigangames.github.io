@@ -5,6 +5,26 @@
 intro = "A new reel goes up every week, and each one shows only what's new since the last. The oldest is at the bottom."
 
 [[reel]]
+date = 2026-12-26
+length = "2:58"
+title = "The alert that was really an order"
+summary = "Your staff work each alert like a ticket. Saying yes to a Target Package used to send one of your ships off to attack, and now it's only information."
+music = "Closing Range, GHOST TRACK's own layered score."
+video = "IBAgKHtM7Ds"
+
+[[reel.change]]
+name = "TARGET PACKAGES"
+text = "Call a contact hostile and Chief Sall, your Threat Analyst, starts a Target Package on it by herself, in between your alerts. A purple dial beside the contact fills as she works, and a small envelope shows when it's done. Every ship that can see that contact aims better for it, and her Captain knows its weak spot. A package never changes a ship's orders. Attacking is an order of its own, and it's always your call."
+
+[[reel.change]]
+name = "ENGINE FLAMES"
+text = "Your ships' engines show a flame as they burn, small jets push them round in a turn, and each ship leaves a trail behind her."
+
+[[reel.change]]
+name = "ASTEROIDS"
+text = "My test battles have their first asteroids. Whatever is behind one drops off your radar, your heat sensors and your cameras."
+
+[[reel]]
 date = 2026-12-19
 length = "2:07"
 title = "Gunfire on the map"

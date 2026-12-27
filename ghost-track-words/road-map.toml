@@ -3,8 +3,8 @@
 
 [page]
 # The weekly run rewrites these two with the week's change.
-counted_on = "December 12"
-last_change = "Nine pieces were finished this week, among them real orbits around Saturn, the Debrief's Key Moments, and a tape deck you can switch on during a watch."
+counted_on = "December 26"
+last_change = "Two more pieces were finished this week: a Windows build my friends can run, and a file they send back so I can watch the battle they played."
 
 intro = "One block is one named piece of the design. When the design grows, its row gets longer."
 caution = "A short row can look nearly done when there just isn't much designed there yet. Art is a good example: most of what is designed is built, and the ships are still grey blockouts."
@@ -16,14 +16,14 @@ label = "MILESTONE 1 · DONE NOV 22"
 text = "The first mission, Blind Watch, plays from start to finish."
 
 [[milestone]]
-state = "soon"
-label = "MILESTONE 2 · NOW"
-text = "Finishing Blind Watch: a bunker prologue that teaches it, a Debrief of Key Moments, deeper help, and a Windows build for the first testers."
+state = "built"
+label = "MILESTONE 2 · DONE DEC 22"
+text = "Blind Watch, finished: a bunker prologue that teaches it, a Debrief of Key Moments, and real orbits around Saturn."
 
 [[milestone]]
-state = "waits"
-label = "MILESTONE 3 · AFTER THAT"
-text = "A testing sandbox and better debugging."
+state = "soon"
+label = "MILESTONE 3 · NOW"
+text = "A testing sandbox, the first asteroid fields, and better debugging."
 
 [[milestone]]
 state = "waits"

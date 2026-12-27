@@ -18,8 +18,8 @@ form_url = "https://docs.google.com/forms/d/e/1FAIpQLSdTLLa7q4UPl3zx8JHOGQB_nAix
 
 [cover]
 eyebrow = "TACTICAL FLEET COMMAND // NO GOD CAMERA"
-# The opening is the owner's own words (December 1). Change it only at their word.
-opening = "GHOST TRACK is a space fleet simulation game, where you run intelligence for a battlefleet through CRT consoles and camera feeds. Reports can be wrong, delayed, or spoofed; so you must send camera drones to visually confirm targets for the ships in your command."
+# The opening is the owner's own words (December 1, its second sentence new on December 26). Change it only at their word.
+opening = "GHOST TRACK is a space strategy game, where you run intelligence for a battlefleet through CRT consoles and camera feeds. You work with imperfect information, all informed by the Captains and devices in your fleet, and must confirm targets or take a risk on the unknown."
 status = "In development. One mission is built so far, and a new reel goes up every week."
 # Setting lines: a few lines about the world, under the opening. Each one is the owner's to approve, line by line. The first is the owner's own
 # sentence, with "a few centuries ago" for "a long time ago". Approved as written by the owner 2026-12-06. Nothing shows while the list is empty.

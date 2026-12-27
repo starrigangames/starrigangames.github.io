@@ -1,6 +1,6 @@
 # The game page, and the four chapters on the front page. Owner: read README.md in this folder first.
 
-intro = "GHOST TRACK is a space fleet simulation game, where you run intelligence for a battlefleet through CRT consoles and camera feeds. A lot of this isn't built yet, so every piece is marked with how far along it is."
+intro = "GHOST TRACK is a space strategy game, where you run intelligence for a battlefleet through CRT consoles and camera feeds. A lot of this isn't built yet, so every piece is marked with how far along it is."
 
 # Setting lines: a few lines about the world, under the intro. Each one is the owner's to approve, line by line.
 # Approved by the owner 2026-12-06; the last is a hint. Nothing shows while the list is empty.
@@ -78,7 +78,7 @@ text = "After a mission, see what you believed, what was really there, and both 
 name = "GHOST TRACK"
 piece = "Ghosts that stay on the plot until found or dropped"
 glossary = "ghost"
-more = "Milestone 2 keeps a ghost on the plot until it is found or dropped."
+more = "It stays on the plot until it is found or dropped."
 
 [[chapter.term]]
 name = "KEY MOMENTS"
